@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "YauGap.uniform_gap",
+    "YauGap.Frequency.selection",
+    "YauGap.Frequency.selection_tail",
+    "YauGap.Contacts.distance_lipschitz",
+    "YauGap.Contacts.admissible_contacts",
+    "YauGap.Limit.no_local_blowup"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

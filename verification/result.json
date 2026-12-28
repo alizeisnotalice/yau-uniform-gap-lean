@@ -1,0 +1,19 @@
+{
+  "status": "clean-build-and-named-axiom-audit-passed-independent-comparator-pending",
+  "date": "2026-12-28",
+  "source_files": 1796,
+  "lean_explicit_modules": 1791,
+  "named_declarations": 7027,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "all_named_axioms_standard_only": true,
+  "clean_build_exit_code": 0,
+  "named_axiom_audit_exit_code": 0,
+  "independent_comparator": "pending",
+  "palomar_registration": "not_claimed",
+  "source_manifest_sha256": "bfb1e8204ee173ca1a02dc821db7db838da45d5956deecf9f7f9595d632ad150",
+  "named_axiom_ledger_sha256": "4d26fcde478d8c90c55f8088b307bf2be377fa6425a8cceb1f9d0bcdd4399acb"
+}

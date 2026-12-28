@@ -1,0 +1,60 @@
+version: v0.4
+project:
+  name: A Uniform Gap above n/2 toward Yau's Conjecture
+  description: >-
+    Lean 4 proof of a positive improvement above n/2 for the first positive
+    intrinsic Laplace eigenvalue of smooth closed connected embedded minimal
+    hypersurfaces in the unit sphere, with the gap depending only on the fixed dimension.
+  authors:
+    - Zhihao Zheng
+  responsible_maintainers:
+    - Zhihao Zheng
+  license: Apache-2.0
+classification:
+  arxiv: [math.DG, math.AP]
+  msc2020: [53C42, 58J50, 35P15]
+sources:
+  - title: A Uniform Gap above n/2 toward Yau's Conjecture
+    authors:
+      - Zimo Liu
+      - Yibo Peng
+      - Haotian Tang
+      - Zhihao Zheng
+    type: paper
+    relationship: formalizes
+    note: >-
+      Public preprint https://hexagonmath.org/2612.09263v1. Reference server PDF
+      SHA-256 9e1b15d05659c25a5a0fb7bed1b52a97c13ae6e4f5375d3d083a46f9e38f804c.
+status:
+  scope: >-
+    Fixed-dimensional gap main theorem and five further explicitly named comparison
+    targets, with proof components for the numbered manuscript statements. Exact
+    statement alignment and representative convention are described in STATEMENT-ALIGNMENT.md.
+automation:
+  methods:
+    - method: agent
+      framework: OpenAI Codex and ChatGPT
+      models:
+        - GPT-6
+        - GPT-6.2 Sol
+      tool_setup: >-
+        AI-assisted Lean definitions, development, mathematical proof implementation,
+        and machine verification with pinned Lean and Mathlib.
+      prompting_notes: >-
+        Preserve statement quantifiers, standard axioms and alignment of local analytic
+        implications with the actual selected geometry.
+  notes: >-
+    AI-assisted mathematical development and formalization. No estimate of automation
+    percentage is claimed.
+fidelity:
+  divergences: >-
+    The hypersurface is represented by its embedded image and smooth regular local
+    parametrizations. Lemma 4.3 pointwise estimates apply to the continuous representative
+    used in the main proof; arbitrary bounded measurable representatives do not suffice.
+    Lemma 2.1 selection is constructed on a common tail. See the alignment table.
+review:
+  status: unchecked
+  reviewers: []
+  notes: >-
+    A clean build of all 1,791 explicit Lean source modules completed successfully on 2026-12-28. A separate named-axiom audit of 7,027 declarations completed successfully; each declaration uses only the permitted standard axioms (or a subset). A second independent Comparator run, including strict kernel rechecking, is in progress; no completed Comparator result is claimed by this release. No independent human peer review or Palomar registry acceptance is claimed.
+acknowledgements: The implementation uses Lean and Mathlib.
